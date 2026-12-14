@@ -19,6 +19,7 @@ network:
   allowed:
     - github.blog
     - github.com
+    - awesome-copilot.github.com
 safe-outputs:
   create-pull-request:
     base-branch: main
@@ -31,8 +32,9 @@ safe-outputs:
 # Update GitHub Info
 
 Read `notes/mona-notes.md` and the current `site/content/github-info.md`. Fetch
-both `https://github.blog/latest/` and `https://github.blog/changelog/` with the
-web-fetch tool. Use only facts verified in those official sources.
+`https://github.blog/latest/`, `https://github.blog/changelog/`, and
+`https://awesome-copilot.github.com/workflows/` with the web-fetch tool. Use
+only facts verified in those sources.
 
 Identify recent developments that offer practical value to GitHub developers.
 Avoid duplicating existing content or adding items that are not useful to the
@@ -47,5 +49,5 @@ Include a concise summary and the source links in the pull request description.
 Do not push directly to `main` or use direct GitHub/API writes.
 
 Use `noop` with a brief reason when there is no new, useful, verified update.
-If the notes, destination file, or either source page cannot be read, do not
-guess or make a partial update; report the task as incomplete.
+If the notes, destination file, or any source page cannot be read, do not guess
+or make a partial update; report the task as incomplete.
