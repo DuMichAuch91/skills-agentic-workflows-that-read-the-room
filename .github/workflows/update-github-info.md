@@ -12,7 +12,7 @@ strict: true
 engine:
   id: copilot
   copilot-sdk: true
-model: gpt-5-mini
+model-routing: false
 tools:
   edit:
   web-fetch:
